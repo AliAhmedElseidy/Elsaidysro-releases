@@ -13,3 +13,9 @@ Central release ledger for Android APKs, PCK resource packs, manifests, checksum
 - Staging-only `Elsaidy-JOBSRO-Parity-Test.apk` is recorded as **unpublished** in `release-notes/v9.md` and `COMPATIBILITY_MATRIX.md`.
 - See `COMPATIBILITY_MATRIX.md`, `RELEASE_HISTORY.md`, `releases/catalog.json`, and `release-notes/`.
 - Full Phase 23 reports & roadmap live in `AliAhmedElseidy/Elsaidysro-server` (`docs/reports/PHASE23_UNIFIED_ASSET_ARCHITECTURE/`).
+
+## Automatic Android APK Publishing
+- Live Download Page: https://hag.elsaidy.org/download
+- Live Latest APK: https://hag.elsaidy.org/downloads/latest.apk
+- Live Metadata JSON: https://hag.elsaidy.org/downloads/releases.json
+- Full CI/CD, Rollback & Secrets Guide: [APK_AUTO_PUBLISH_GUIDE.md](APK_AUTO_PUBLISH_GUIDE.md)
