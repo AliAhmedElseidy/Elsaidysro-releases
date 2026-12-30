@@ -25,3 +25,8 @@ After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and fli
 ## Final Live CDN Baseline (2026-12-30 — 10 Packs)
 - **Live `manifest.json` (`10` packs, `1,040.74 MiB` raw / `727.16 MiB` `e.gz`):** SHA-256 **`5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031`**.
 - **Batch D deployed LIVE:** `elsaidy_s6_p25_hd_icons.pck` (`11,164,452 B`, `f99c204cef6f792fddd0f6e406a06d37359e2ba897ac24c7abec0c41c73b00b4`) / `.pck.gz` (`10,553,242 B`, `afb6f353f83d683c475168a682c8a70d9a6740bf4bbdaa4de89d7f45f92a880d`).
+
+## Server Arena / CTF Fix Sync (2026-12-30)
+- **APK v9 (`v0.9.0+9`, UNCHANGED):** SHA-256 `37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b` (no new release artifact needed).
+- **Live `manifest.json` (UNCHANGED, `10` packs):** SHA-256 `5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031`.
+- **Live backend:** `sistem_arena.js` UTC scheduler + APK v9 Events/CTF/Survival/Sook contract fix deployed (`PID 155919`, `ALL_AUTOMATED_PASS` `11/11`). Physical `SM-A165F` test: `NOT TESTED`.
