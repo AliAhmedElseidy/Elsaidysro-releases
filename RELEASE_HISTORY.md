@@ -35,3 +35,5 @@ After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and fli
 - **APK v9 (`v0.9.0+9`, UNCHANGED):** SHA-256 `37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b` (no rebuild required).
 - **Live `manifest.json` (`10` packs, UNCHANGED):** SHA-256 `5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031` (external `HTTP/2 200` + `Range 206` verified).
 - **Live backend (`PID 213345`):** P0/P1 hardening + clean-room `sistem_job.js` (`WebCharJob`), `13/13` `ALL_AUTOMATED_PASS`, live `400 KiB` -> `1009` probe PASS, `error_log = 0 B`. Physical `SM-A165F` test: **`NOT TESTED`**.
+
+- **v10 (`0.10.0`, `versionCode=10`, 2026-12-30 UTC — `Latest`):** `JOBSRO_ELSAIDY_TEST_v10.apk` (`35,667,616 B`, SHA-256 `c63520c7d40748c24f43e89c1c4e4fdaabbdf5d68290c9156445a89e9003a85b`, same cert `4950f922...`). Phase 32 Open-World PK & Karma client integration, bilingual EN/AR UI, `PK_PURPLE` `#FF58FE`. `v9` preserved as `Previous`.
