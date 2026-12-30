@@ -14,3 +14,10 @@ gh release create apk-v0.9.0 /var/www/jobsro-downloads/JOBSRO_ELSAIDY_TEST_v9.ap
 ```
 
 After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and flip `uploaded_to_github_releases: true` in `releases/catalog.json`.
+
+## Live CDN & Staging Pack Sync (2026-12-30)
+- **APK v9 (`v0.9.0+9`, UNCHANGED):** SHA-256 `37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b`.
+- **Live `manifest.json` (`9` packs, `717.09 MiB` `e.gz`):** SHA-256 `62fcc53405e3a2eca9fe5519a11e690494884c5985698437e6f68b6be7ce4641`.
+  - `elsaidy_s6_p25_detail_fx.pck` (`8,813,860 B`, `69562624...`) / `.pck.gz` (`8,535,746 B`, `f99bf71e...`)
+  - `elsaidy_s6_p25_arenas.pck` (`32,887,748 B`, `8817b870...`) / `.pck.gz` (`24,750,945 B`, `fc7c82f2...`)
+- **Staging Batch D (NOT live yet):** `elsaidy_s6_p25_hd_icons.pck` (`11,164,452 B`, `f99c204cef6f792fddd0f6e406a06d37359e2ba897ac24c7abec0c41c73b00b4`) / `.pck.gz` (`10,553,242 B`, `afb6f353f83d683c475168a682c8a70d9a6740bf4bbdaa4de89d7f45f92a880d`).
