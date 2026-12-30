@@ -1,0 +1,39 @@
+{
+  "project": "ELSAIDY SRO",
+  "catalog_version": 1,
+  "last_updated": "2026-12-30",
+  "artifacts": [
+    {
+      "name": "JOBSRO_ELSAIDY_TEST_v7.apk",
+      "version": "0.7.0",
+      "status": "historical-test-build",
+      "sha256": "b008ddc8fd82966a68e7cdb3c9192fccb31825c0bfd0cc1ebe0b68a99c8d290c",
+      "size_bytes": 35613815,
+      "package_id": "org.elsaidy.sro.jobsro.test",
+      "uploaded_to_github": false
+    },
+    {
+      "name": "JOBSRO_ELSAIDY_TEST_v8.apk",
+      "version": "0.8.0",
+      "status": "published-test-build",
+      "sha256": "e4fb7ef806fd045ca132b81ca90714a3682b1d6ba42dd78b1b2becea70cc0153",
+      "size_bytes": 35617911,
+      "package_id": "org.elsaidy.sro.jobsro.test",
+      "download_url": "https://hag.elsaidy.org/downloads/JOBSRO_ELSAIDY_TEST_v8.apk",
+      "uploaded_to_github": false,
+      "device_acceptance": "pending"
+    },
+    {
+      "name": "elsaidy_s6_phase16_stabilization.pck",
+      "status": "additive-patch",
+      "sha256_prefix": "7408af6a",
+      "size_bytes": 20612,
+      "uploaded_to_github": false
+    }
+  ],
+  "notes": [
+    "Six original production PCK packs exist on the game CDN; their individual hashes must be imported from the VPS manifest before publishing this catalog as complete.",
+    "Do not infer a full SHA-256 from a stored prefix.",
+    "APK and PCK binary uploads remain pending."
+  ]
+}
