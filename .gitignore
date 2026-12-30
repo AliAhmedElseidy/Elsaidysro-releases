@@ -1,0 +1,21 @@
+# Never commit release binaries, copyrighted archives, or secrets
+*.apk
+*.aab
+*.pck
+*.bgz
+*.pk2
+*.exe
+*.dll
+*.bak
+*.bak_*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+config.json
+.DS_Store
+Thumbs.db

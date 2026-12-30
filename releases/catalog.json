@@ -1,6 +1,6 @@
 {
   "project": "ELSAIDY SRO",
-  "catalog_version": 2,
+  "catalog_version": 3,
   "last_updated": "2026-12-30",
   "protocol": "PROTO=10",
   "min_shell": 6,
@@ -25,13 +25,28 @@
       "kind": "apk",
       "version": "0.8.0",
       "version_code": 8,
-      "status": "published-test-build",
+      "status": "historical-test-build",
       "sha256": "e4fb7ef806fd045ca132b81ca90714a3682b1d6ba42dd78b1b2becea70cc0153",
       "size_bytes": 35617911,
       "package_id": "org.elsaidy.sro.jobsro.test",
       "download_url": "https://hag.elsaidy.org/downloads/JOBSRO_ELSAIDY_TEST_v8.apk",
       "uploaded_to_github_releases": false,
       "device_acceptance": "pending"
+    },
+    {
+      "name": "JOBSRO_ELSAIDY_TEST_v9.apk",
+      "kind": "apk",
+      "version": "0.9.0",
+      "version_code": 9,
+      "status": "published-test-build",
+      "sha256": "37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b",
+      "size_bytes": 35642710,
+      "package_id": "org.elsaidy.sro.jobsro.test",
+      "download_url": "https://hag.elsaidy.org/downloads/JOBSRO_ELSAIDY_TEST_v9.apk",
+      "source_commit": "68d7286",
+      "uploaded_to_github_releases": false,
+      "device_acceptance": "pending",
+      "notes": "PvP HUD/menu + PvP cape window. No new APK built in Phase 23."
     },
     {
       "name": "elsaidy_s6_base_imported.pck",
