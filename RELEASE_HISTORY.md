@@ -30,3 +30,8 @@ After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and fli
 - **APK v9 (`v0.9.0+9`, UNCHANGED):** SHA-256 `37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b` (no new release artifact needed).
 - **Live `manifest.json` (UNCHANGED, `10` packs):** SHA-256 `5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031`.
 - **Live backend:** `sistem_arena.js` UTC scheduler + APK v9 Events/CTF/Survival/Sook contract fix deployed (`PID 155919`, `ALL_AUTOMATED_PASS` `11/11`). Physical `SM-A165F` test: `NOT TESTED`.
+
+## Master Audit P0/P1 & Job Engine Sync (2026-12-30)
+- **APK v9 (`v0.9.0+9`, UNCHANGED):** SHA-256 `37494f046fa272c6174f21cccd81007322f6412d8b7440973c6f8e13125de64b` (no rebuild required).
+- **Live `manifest.json` (`10` packs, UNCHANGED):** SHA-256 `5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031` (external `HTTP/2 200` + `Range 206` verified).
+- **Live backend (`PID 213345`):** P0/P1 hardening + clean-room `sistem_job.js` (`WebCharJob`), `13/13` `ALL_AUTOMATED_PASS`, live `400 KiB` -> `1009` probe PASS, `error_log = 0 B`. Physical `SM-A165F` test: **`NOT TESTED`**.
