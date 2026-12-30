@@ -1,0 +1,67 @@
+{
+  "v": 1,
+  "version": "elsaidy-s6-fullworld-1",
+  "minShell": 6,
+  "shell6": {
+    "base": {
+      "file": "elsaidy_s6_base_imported.pck",
+      "size": 470776164,
+      "sha256": "2cbdfd6b7aab449fcc98e67d13b65ac2c643029c687ea7a32c6af32f005994e8"
+    }
+  },
+  "shell5": {
+    "version": "elsaidy-s6-fullworld-1",
+    "packs": [
+      {
+        "file": "elsaidy_s6_jangan_world.pck",
+        "size": 42655652,
+        "sha256": "d99345469beaa82b0e9d7241285cfc8e0dccd760a8630994485611bc85b6c6ed"
+      },
+      {
+        "file": "elsaidy_s6_visual_recovery.pck",
+        "size": 181714420,
+        "sha256": "04114d83b131fff45610b517cf8d8a3098335dd1f4bc27acd89584bc09762289"
+      },
+      {
+        "file": "elsaidy_s6_phase8_integration.pck",
+        "size": 151617736,
+        "sha256": "e30288bb81a572381db7d193642c7a6aee567abc74224f02073009885b572ba1"
+      },
+      {
+        "file": "elsaidy_s6_phase9_core_assets.pck",
+        "size": 7999716,
+        "sha256": "fcd52c62eef755a4bdc030e5b2f932324490d7242a55ee90f485cf65ffd2bcb7"
+      },
+      {
+        "file": "elsaidy_s6_phase9_provinces.pck",
+        "size": 183640580,
+        "sha256": "de4d469071a01b3d33932a229ef99b8cfc2f800448e9e6eb9b4224bc50b6c3a4"
+      },
+      {
+        "file": "elsaidy_s6_phase16_stabilization.pck",
+        "size": 20612,
+        "sha256": "7408af6a35ae08a6f6365cfbe7ef49e7bccd33fc4e578889b9de1d8ede19cde5"
+      }
+    ]
+  },
+  "meta": {
+    "engineVersion": "4.7.2",
+    "formatVersion": 4,
+    "zoneReady": [
+      "jangan_province",
+      "donwhang_province",
+      "hotan_province",
+      "samarkand_province",
+      "europe_province"
+    ],
+    "totalBytes": 1038424880,
+    "baseBytes": 470776164,
+    "janganWorldBytes": 42655652,
+    "visualRecoveryBytes": 181714420,
+    "phase8IntegrationBytes": 151617736,
+    "phase9CoreAssetsBytes": 7999716,
+    "phase9ProvincesBytes": 183640580,
+    "note": "Phase 16 stabilization patch (+20.6 KB): adds authoritative zones/*/move.json for all 5 provinces generated strictly from server/world.json + game-config.json (non-ice water rects matching server terrain.js:283 + slopeOverrides), and restores 13 verified mastery @2x entries in data/hd_icons.json (51/51 targets exist).",
+    "phase16StabilizationBytes": 20612
+  }
+}

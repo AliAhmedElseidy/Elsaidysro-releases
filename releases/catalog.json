@@ -1,39 +1,107 @@
 {
   "project": "ELSAIDY SRO",
-  "catalog_version": 1,
+  "catalog_version": 2,
   "last_updated": "2026-12-30",
+  "protocol": "PROTO=10",
+  "min_shell": 6,
+  "manifest_sha256": "066f5e453c8dc7d757d1c5491eafe3669a86cfe164304877238ad678f21c5ef2",
+  "manifest_url": "https://hag.elsaidy.org/godot/production/manifest.json",
   "artifacts": [
     {
       "name": "JOBSRO_ELSAIDY_TEST_v7.apk",
+      "kind": "apk",
       "version": "0.7.0",
+      "version_code": 7,
       "status": "historical-test-build",
       "sha256": "b008ddc8fd82966a68e7cdb3c9192fccb31825c0bfd0cc1ebe0b68a99c8d290c",
       "size_bytes": 35613815,
       "package_id": "org.elsaidy.sro.jobsro.test",
-      "uploaded_to_github": false
+      "download_url": "https://hag.elsaidy.org/downloads/JOBSRO_ELSAIDY_TEST_v7.apk",
+      "uploaded_to_github_releases": false,
+      "notes": "Historical rollback APK; awaiting owner GitHub Releases upload (no gh/token on VPS)."
     },
     {
       "name": "JOBSRO_ELSAIDY_TEST_v8.apk",
+      "kind": "apk",
       "version": "0.8.0",
+      "version_code": 8,
       "status": "published-test-build",
       "sha256": "e4fb7ef806fd045ca132b81ca90714a3682b1d6ba42dd78b1b2becea70cc0153",
       "size_bytes": 35617911,
       "package_id": "org.elsaidy.sro.jobsro.test",
       "download_url": "https://hag.elsaidy.org/downloads/JOBSRO_ELSAIDY_TEST_v8.apk",
-      "uploaded_to_github": false,
+      "uploaded_to_github_releases": false,
       "device_acceptance": "pending"
     },
     {
+      "name": "elsaidy_s6_base_imported.pck",
+      "kind": "pck",
+      "layer": 1,
+      "storage": "external-cdn",
+      "sha256": "2cbdfd6b7aab449fcc98e67d13b65ac2c643029c687ea7a32c6af32f005994e8",
+      "size_bytes": 470776164,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_base_imported.pck"
+    },
+    {
+      "name": "elsaidy_s6_jangan_world.pck",
+      "kind": "pck",
+      "layer": 2,
+      "storage": "external-cdn",
+      "sha256": "d99345469beaa82b0e9d7241285cfc8e0dccd760a8630994485611bc85b6c6ed",
+      "size_bytes": 42655652,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_jangan_world.pck"
+    },
+    {
+      "name": "elsaidy_s6_visual_recovery.pck",
+      "kind": "pck",
+      "layer": 3,
+      "storage": "external-cdn",
+      "sha256": "04114d83b131fff45610b517cf8d8a3098335dd1f4bc27acd89584bc09762289",
+      "size_bytes": 181714420,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_visual_recovery.pck"
+    },
+    {
+      "name": "elsaidy_s6_phase8_integration.pck",
+      "kind": "pck",
+      "layer": 4,
+      "storage": "external-cdn",
+      "sha256": "e30288bb81a572381db7d193642c7a6aee567abc74224f02073009885b572ba1",
+      "size_bytes": 151617736,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_phase8_integration.pck"
+    },
+    {
+      "name": "elsaidy_s6_phase9_core_assets.pck",
+      "kind": "pck",
+      "layer": 5,
+      "storage": "external-cdn",
+      "sha256": "fcd52c62eef755a4bdc030e5b2f932324490d7242a55ee90f485cf65ffd2bcb7",
+      "size_bytes": 7999716,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_phase9_core_assets.pck"
+    },
+    {
+      "name": "elsaidy_s6_phase9_provinces.pck",
+      "kind": "pck",
+      "layer": 6,
+      "storage": "external-cdn",
+      "sha256": "de4d469071a01b3d33932a229ef99b8cfc2f800448e9e6eb9b4224bc50b6c3a4",
+      "size_bytes": 183640580,
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_phase9_provinces.pck"
+    },
+    {
       "name": "elsaidy_s6_phase16_stabilization.pck",
+      "kind": "pck",
+      "layer": 7,
       "status": "additive-patch",
-      "sha256_prefix": "7408af6a",
+      "storage": "external-cdn",
+      "sha256": "7408af6a35ae08a6f6365cfbe7ef49e7bccd33fc4e578889b9de1d8ede19cde5",
       "size_bytes": 20612,
-      "uploaded_to_github": false
+      "download_url": "https://hag.elsaidy.org/godot/production/elsaidy_s6_phase16_stabilization.pck",
+      "uploaded_to_github_releases": false
     }
   ],
   "notes": [
-    "Six original production PCK packs exist on the game CDN; their individual hashes must be imported from the VPS manifest before publishing this catalog as complete.",
-    "Do not infer a full SHA-256 from a stored prefix.",
-    "APK and PCK binary uploads remain pending."
+    "All 7 PCK full SHA-256 hashes verified directly against /var/www/godot/production/manifest.json.",
+    "Large immutable PCKs remain hosted on HTTPS CDN with HTTP Range 206 support; do NOT commit binaries to Git history.",
+    "APK v7/v8 GitHub Release asset upload requires owner gh CLI authentication or GitHub web UI upload."
   ]
 }

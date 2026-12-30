@@ -18,3 +18,9 @@ Every release must identify:
 
 ## Import status
 Release metadata is being bootstrapped. Binary APK/PCK files have not yet been uploaded to GitHub Releases or object storage.
+
+## Release Ledger Baseline (2026-12-30)
+- Exact live `manifests/manifest.json` (`sha256: 066f5e453c8dc7d757d1c5491eafe3669a86cfe164304877238ad678f21c5ef2`) imported.
+- Complete `checksums/SHA256SUMS.txt` covers `v7.apk`, `v8.apk`, all `7` immutable PCKs (`990.30 MiB`), and `manifest.json`.
+- See `COMPATIBILITY_MATRIX.md`, `RELEASE_HISTORY.md`, `releases/catalog.json`, and `release-notes/`.
+- Binary APK upload to GitHub Releases requires owner `gh` CLI authentication (`RELEASE_HISTORY.md`).
