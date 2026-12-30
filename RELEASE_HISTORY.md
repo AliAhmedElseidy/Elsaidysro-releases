@@ -21,3 +21,7 @@ After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and fli
   - `elsaidy_s6_p25_detail_fx.pck` (`8,813,860 B`, `69562624...`) / `.pck.gz` (`8,535,746 B`, `f99bf71e...`)
   - `elsaidy_s6_p25_arenas.pck` (`32,887,748 B`, `8817b870...`) / `.pck.gz` (`24,750,945 B`, `fc7c82f2...`)
 - **Staging Batch D (NOT live yet):** `elsaidy_s6_p25_hd_icons.pck` (`11,164,452 B`, `f99c204cef6f792fddd0f6e406a06d37359e2ba897ac24c7abec0c41c73b00b4`) / `.pck.gz` (`10,553,242 B`, `afb6f353f83d683c475168a682c8a70d9a6740bf4bbdaa4de89d7f45f92a880d`).
+
+## Final Live CDN Baseline (2026-12-30 — 10 Packs)
+- **Live `manifest.json` (`10` packs, `1,040.74 MiB` raw / `727.16 MiB` `e.gz`):** SHA-256 **`5a2a6e7f7104c3057d71318ebd20778a7a5be4ae33f89139f46e756702bcb031`**.
+- **Batch D deployed LIVE:** `elsaidy_s6_p25_hd_icons.pck` (`11,164,452 B`, `f99c204cef6f792fddd0f6e406a06d37359e2ba897ac24c7abec0c41c73b00b4`) / `.pck.gz` (`10,553,242 B`, `afb6f353f83d683c475168a682c8a70d9a6740bf4bbdaa4de89d7f45f92a880d`).
