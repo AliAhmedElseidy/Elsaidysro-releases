@@ -19,3 +19,7 @@ Central release ledger for Android APKs, PCK resource packs, manifests, checksum
 - Live Latest APK: https://hag.elsaidy.org/downloads/latest.apk
 - Live Metadata JSON: https://hag.elsaidy.org/downloads/releases.json
 - Full CI/CD, Rollback & Secrets Guide: [APK_AUTO_PUBLISH_GUIDE.md](APK_AUTO_PUBLISH_GUIDE.md)
+
+## Master Documentation
+- **Repository Responsibility:** Release metadata, SHA-256 checksums, release notes, CI/CD guide, and live `website-releases.json` mirror.
+- **Central Master Index:** [PROJECT_MASTER_INDEX.md](https://github.com/AliAhmedElseidy/Elsaidysro-server/blob/main/docs/PROJECT_MASTER_INDEX.md)
