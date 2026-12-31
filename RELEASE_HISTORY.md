@@ -37,3 +37,5 @@ After uploading, verify asset SHA-256 matches `checksums/SHA256SUMS.txt` and fli
 - **Live backend (`PID 213345`):** P0/P1 hardening + clean-room `sistem_job.js` (`WebCharJob`), `13/13` `ALL_AUTOMATED_PASS`, live `400 KiB` -> `1009` probe PASS, `error_log = 0 B`. Physical `SM-A165F` test: **`NOT TESTED`**.
 
 - **v10 (`0.10.0`, `versionCode=10`, 2026-12-30 UTC — `Latest`):** `JOBSRO_ELSAIDY_TEST_v10.apk` (`35,667,616 B`, SHA-256 `c63520c7d40748c24f43e89c1c4e4fdaabbdf5d68290c9156445a89e9003a85b`, same cert `4950f922...`). Phase 32 Open-World PK & Karma client integration, bilingual EN/AR UI, `PK_PURPLE` `#FF58FE`. `v9` preserved as `Previous`.
+
+- **v11 (`0.11.0`, `versionCode=11`, 2026-12-31 UTC — `Latest`):** `JOBSRO_ELSAIDY_TEST_v11.apk` (`35,671,881 B`, SHA-256 `364bc3609ecf63acf6ebdeb7b960551e85fe51c73fe2a8c4e142adf36f783b89`, same cert `4950f922...`). Phase 33 Login Roc continuity, `+plus`/Devil Spirit char preview, and `return_confirm.gd` Return Buff confirmation dialog. `v10` & `v9` preserved as `Previous`.
